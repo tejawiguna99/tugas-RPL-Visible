@@ -1,0 +1,163 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="_RosXZwTE5L1ibVPOZQR">
+    <mxGraphModel dx="1778" dy="1018" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-8" parent="1" style="swimlane;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="User" vertex="1">
+          <mxGeometry height="960" width="310" x="60" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-6" parent="HRyhY5AHoEirz6Vye1jE-8" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Membuka aplikasi VISIBLE" vertex="1">
+          <mxGeometry height="40" width="202.5" x="53.75" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-49" edge="1" parent="HRyhY5AHoEirz6Vye1jE-8" source="HRyhY5AHoEirz6Vye1jE-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-19" parent="HRyhY5AHoEirz6Vye1jE-8" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Memasukkan ID Pengguna dan Kata Sandi" vertex="1">
+          <mxGeometry height="50" width="191.25" x="59.379999999999995" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-44" edge="1" parent="HRyhY5AHoEirz6Vye1jE-8" source="HRyhY5AHoEirz6Vye1jE-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-7" parent="HRyhY5AHoEirz6Vye1jE-8" style="ellipse;html=1;fillColor=light-dark(#000000,#000000);strokeColor=none;fontSize=15;rounded=0;curved=0;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="135" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-48" parent="HRyhY5AHoEirz6Vye1jE-8" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Klik &quot;Ingat Saya?&quot;" vertex="1">
+          <mxGeometry height="80" width="111.25" x="99.38" y="553" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-28" parent="HRyhY5AHoEirz6Vye1jE-8" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Klik Masuk" vertex="1">
+          <mxGeometry height="40" width="111.25" x="99.38" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-50" edge="1" parent="HRyhY5AHoEirz6Vye1jE-8" source="HRyhY5AHoEirz6Vye1jE-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-7" connectable="0" parent="HRyhY5AHoEirz6Vye1jE-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;fontSize=15;labelPadding=0 4;labelBackgroundColor=none;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="-0.2593" y="-1" as="geometry">
+            <mxPoint x="20" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-10" parent="1" style="swimlane;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sistem" vertex="1">
+          <mxGeometry height="960" width="330" x="370" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-23" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelPadding=0 4;fontSize=15;labelBackgroundColor=none;" target="HRyhY5AHoEirz6Vye1jE-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-16" parent="HRyhY5AHoEirz6Vye1jE-10" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menampilkan sesi tersimpan &amp;amp; sinkronisasi data" vertex="1">
+          <mxGeometry height="50" width="202.5" x="69.06" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-38" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-4" connectable="0" parent="HRyhY5AHoEirz6Vye1jE-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;fontSize=15;labelPadding=0 4;labelBackgroundColor=none;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="-0.7466" y="-1" as="geometry">
+            <mxPoint x="11" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-3" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.019;entryY=0.635;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HRyhY5AHoEirz6Vye1jE-37">
+          <mxGeometry relative="1" x="-0.027" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="315" />
+              <mxPoint x="290" y="875.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-5" connectable="0" parent="6_27EvhHxpFbDvNQhAiL-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=15;labelBackgroundColor=none;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="-0.9207" y="-1" as="geometry">
+            <mxPoint x="-2" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-20" parent="HRyhY5AHoEirz6Vye1jE-10" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sesi &quot;Ingat Saya&quot; aktif?" vertex="1">
+          <mxGeometry height="90" width="139" x="100.8" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-36" parent="HRyhY5AHoEirz6Vye1jE-10" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menampilkan halaman login kosong" vertex="1">
+          <mxGeometry height="50" width="181.25" x="79.69" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-59" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-37" parent="HRyhY5AHoEirz6Vye1jE-10" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menampilkan halaman dashboard" vertex="1">
+          <mxGeometry height="40" width="181.25" x="79.69" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-45" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-8" connectable="0" parent="HRyhY5AHoEirz6Vye1jE-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;fontSize=15;labelPadding=0 4;labelBackgroundColor=none;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="0.267" y="1" as="geometry">
+            <mxPoint x="8" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-9" edge="1" parent="HRyhY5AHoEirz6Vye1jE-10" source="HRyhY5AHoEirz6Vye1jE-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HRyhY5AHoEirz6Vye1jE-36">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="281" y="775" />
+              <mxPoint x="281" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-10" connectable="0" parent="6_27EvhHxpFbDvNQhAiL-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=15;fontStyle=0;labelBackgroundColor=none;" value="Tidak" vertex="1">
+          <mxGeometry relative="1" x="-0.9147" y="1" as="geometry">
+            <mxPoint x="-2" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-42" parent="HRyhY5AHoEirz6Vye1jE-10" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Login valid?" vertex="1">
+          <mxGeometry height="90" width="139" x="100.82000000000001" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-52" parent="HRyhY5AHoEirz6Vye1jE-10" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menyimpan sesi" vertex="1">
+          <mxGeometry height="50" width="139" x="95.5" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-58" parent="HRyhY5AHoEirz6Vye1jE-10" style="ellipse;html=1;shape=endState;fillColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);fontSize=15;rounded=0;curved=0;" value="" vertex="1">
+          <mxGeometry height="40" width="44.68" x="147.98" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-22" edge="1" parent="1" source="HRyhY5AHoEirz6Vye1jE-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-16">
+          <mxGeometry relative="1" x="-0.0718" as="geometry">
+            <Array as="points">
+              <mxPoint x="215.1" y="220" />
+              <mxPoint x="540.4" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-39" edge="1" parent="1" source="HRyhY5AHoEirz6Vye1jE-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-19">
+          <mxGeometry relative="1" x="0.0821" as="geometry">
+            <Array as="points">
+              <mxPoint x="540.4" y="500" />
+              <mxPoint x="215" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-51" edge="1" parent="1" source="HRyhY5AHoEirz6Vye1jE-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.464;entryY=0;entryDx=0;entryDy=0;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-6" connectable="0" parent="HRyhY5AHoEirz6Vye1jE-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;fontSize=15;labelPadding=0 4;labelBackgroundColor=none;" value="Ya" vertex="1">
+          <mxGeometry relative="1" x="-0.8083" as="geometry">
+            <mxPoint x="-18" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-43" edge="1" parent="1" source="HRyhY5AHoEirz6Vye1jE-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="HRyhY5AHoEirz6Vye1jE-42">
+          <mxGeometry relative="1" x="-0.0856" as="geometry">
+            <Array as="points">
+              <mxPoint x="215.1" y="760" />
+              <mxPoint x="540.3" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRyhY5AHoEirz6Vye1jE-57" edge="1" parent="1" source="HRyhY5AHoEirz6Vye1jE-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=15;">
+          <mxGeometry relative="1" x="0.0095" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="733" />
+            </Array>
+            <mxPoint x="535.0000000000001" y="712.9999999999999" as="sourcePoint" />
+            <mxPoint x="270.63" y="733" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-11" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;LOGIN&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="6_27EvhHxpFbDvNQhAiL-12" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;ACTIVITY DIAGRAM LOGIN&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User membuka aplikasi VISIBLE.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Sistem menampilkan sesi tersimpan &amp;amp; sinkronisasi data.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Jika sesi &quot;Ingat Saya&quot; aktif, sistem langsung memproses data; jika tidak, sistem menampilkan halaman login kosong.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User memasukkan ID Pengguna dan Kata Sandi.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Jika User mengklik &quot;Ingat Saya&quot;, sistem akan menyimpan sesi.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User mengklik tombol Masuk.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Sistem melakukan validasi login. Jika login valid, sistem menampilkan halaman dashboard.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Selesai.&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="440" width="310" x="720" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
