@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Lq_TdwIl_U-Rzr4z8e5x">
+    <mxGraphModel dx="1226" dy="701" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WFFChWzn3-WjYNeNX78s-20" edge="1" parent="1" source="WFFChWzn3-WjYNeNX78s-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-1" parent="1" style="ellipse;html=1;fillColor=light-dark(#000000,#000000);strokeColor=none;fontSize=15;rounded=0;curved=0;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="210" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-21" edge="1" parent="1" source="WFFChWzn3-WjYNeNX78s-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WFFChWzn3-WjYNeNX78s-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="250" />
+              <mxPoint x="540" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Membuka halaman &amp;amp; Profile" vertex="1">
+          <mxGeometry height="40" width="170" x="145" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-4" parent="1" style="swimlane;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="User" vertex="1">
+          <mxGeometry height="600" width="310" x="75" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-16" parent="WFFChWzn3-WjYNeNX78s-4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menekan tombol Keluar" vertex="1">
+          <mxGeometry height="40" width="160" x="75" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-14" parent="1" style="swimlane;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sistem" vertex="1">
+          <mxGeometry height="600" width="310" x="385" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-15" parent="WFFChWzn3-WjYNeNX78s-14" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Menampilkan&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;halaman &amp;amp; Profile&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="75" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-24" edge="1" parent="WFFChWzn3-WjYNeNX78s-14" source="WFFChWzn3-WjYNeNX78s-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WFFChWzn3-WjYNeNX78s-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-17" parent="WFFChWzn3-WjYNeNX78s-14" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Mengosongkan data pengguna aktif" vertex="1">
+          <mxGeometry height="50" width="160" x="75" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-26" edge="1" parent="WFFChWzn3-WjYNeNX78s-14" source="WFFChWzn3-WjYNeNX78s-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WFFChWzn3-WjYNeNX78s-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-18" parent="WFFChWzn3-WjYNeNX78s-14" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=15;" value="Kembali ke halaman Login&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="160" x="75" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-19" parent="WFFChWzn3-WjYNeNX78s-14" style="ellipse;html=1;shape=endState;fillColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#000000);fontSize=15;rounded=0;curved=0;" value="" vertex="1">
+          <mxGeometry height="40" width="44.68" x="132.66" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-22" edge="1" parent="1" source="WFFChWzn3-WjYNeNX78s-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WFFChWzn3-WjYNeNX78s-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="330" />
+              <mxPoint x="230" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-25" edge="1" parent="1" source="WFFChWzn3-WjYNeNX78s-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WFFChWzn3-WjYNeNX78s-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="420" />
+              <mxPoint x="540" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;LOGOUT&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="95" x="73" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WFFChWzn3-WjYNeNX78s-28" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;ACTIVITY DIAGRAM LOGOUT&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User membuka halaman &amp;amp; Profile.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Sistem menampilkan halaman &amp;amp; Profile.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User menekan tombol Keluar.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Sistem mengosongkan data pengguna aktif.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Sistem kembali ke halaman Login.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 18px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Selesai.&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="500" width="290" x="710" y="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
